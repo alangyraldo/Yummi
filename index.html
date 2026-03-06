@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yummi</title>
+  <link rel="stylesheet" href="css/index.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+
+</head>
+<body>
+  <div class="loader">
+    <div class="overlay">
+        <div class="block"></div>
+        <div class="block"></div>
+    </div>
+
+    <div class="intro-logo">
+        <div class="word" id="word-1">
+            <h1><span>Yum</span></h1>
+        </div>
+        <div class="word" id="word-2">
+            <h1>mi.</h1>
+        </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="spinner-container">
+        <div class="spinner"></div>
+    </div>
+
+    <div class="counter">
+        <div class="count">
+            <div class="digit"><h1>0</h1></div>
+            <div class="digit"><h1>0</h1></div>
+        </div>
+        <div class="count">
+            <div class="digit"><h1>2</h1></div>
+            <div class="digit"><h1>7</h1></div>
+        </div>
+        <div class="count">
+            <div class="digit"><h1>6</h1></div>
+            <div class="digit"><h1>5</h1></div>
+        </div>
+        <div class="count">
+            <div class="digit"><h1>9</h1></div>
+            <div class="digit"><h1>8</h1></div>
+        </div>
+        <div class="count">
+            <div class="digit"><h1>9</h1></div>
+            <div class="digit"><h1>9</h1></div>
+        </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="hero-img">
+        <img src="./img/shop.png" alt="principal">
+    </div>
+
+    <div class="nav">
+        <div class="logo">
+            <a href="./index.html">Yummi</a>
+        </div>
+        <div class="nav-links">
+            <a href="./pages/tienda.html">Tienda</a>
+            <a href="./pages/cupones.html">Cupones</a>
+            <a href="./login.html">Iniciar Sesión</a>
+            <a href="./register.html">Registrarme</a>
+        </div>
+        <div class="btn">
+            <a href="./pages/tienda.html"><ion-icon name="cart-outline"></ion-icon></a>
+        </div>
+    </div>
+
+    <div class="header">
+        <div class="hero-copy">
+            <div class="line">
+                <h1>Pide <span>chill</span></h1>
+            </div>
+            <div class="line">
+                <h1>Nosotros, <span> lo movemos</span></h1>
+            </div>
+        </div>
+        <div class="line">
+            <p>Relájate. Desde comida hasta compras de último minuto, te lo llevamos sin que te muevas del sofá. Delivery fácil, al ritmo de tu vida.</p>
+        </div>
+    </div>
+
+    <div class="cta" onclick="window.location.href='./pages/tienda.html'" style="cursor: pointer;">
+        <div class="cta-label">
+            <p>view all products</p>
+        </div>
+        <div class="cta-icon">
+            <ion-icon name="arrow-forward-outline"></ion-icon>
+        </div>
+    </div>
+  </div>
+
+  <section class="footer">
+  <div class="footer-row">
+    <div class="footer-col">
+      <h4>Info</h4>
+      <ul class="links">
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Compressions</a></li>
+        <li><a href="#">Customers</a></li>
+        <li><a href="#">Service</a></li>
+        <li><a href="#">Collection</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <ul class="links">
+        <li><a href="#">Free Designs</a></li>
+        <li><a href="#">Latest Designs</a></li>
+        <li><a href="#">Themes</a></li>
+        <li><a href="#">Popular Designs</a></li>
+        <li><a href="#">Art Skills</a></li>
+        <li><a href="#">New Uploads</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <ul class="links">
+        <li><a href="#">Customer Agreement</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">GDPR</a></li>
+        <li><a href="#">Security</a></li>
+        <li><a href="#">Testimonials</a></li>
+        <li><a href="#">Media Kit</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Newsletter</h4>
+      <p>
+        Busca restaurantes locales, elige lo que quieras y recibe tu pedido en la puerta de tu casa. Rápido, seguro y sabroso.
+      </p>
+      <form action="#">
+        <input type="text" placeholder="Your email" required>
+        <button type="submit">SUBSCRIBE</button>
+      </form>
+      <div class="icons">
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-linkedin"></i>
+        <i class="fa-brands fa-github"></i>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/CustomEase.min.js"></script>
+
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

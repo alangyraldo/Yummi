@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda - Yummi</title>
+    <link rel="stylesheet" href="../css/tienda.css">
+</head>
+<body>
+    <div class="nav">
+        <div class="logo">
+            <a href="./index.html">Yummi</a>
+        </div>
+        <div class="nav-links">
+            <a href="./pages/cupones.html">Cupones</a>
+            <a href="./login.html">Iniciar Sesión</a>
+            <a href="./register.html">Registrarme</a>
+        </div>
+        <div class="btn">
+            <a href="#" onclick="abrirFormulario()"><ion-icon name="cart-outline"></ion-icon></a>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="search-section">
+            <h1>Catálogo de Recetas</h1>
+            <p>Explora nuestro catálogo completo de recetas de todo el mundo</p>
+            <div class="search-container">
+                <input type="text" id="busqueda" class="search-input" placeholder="Filtrar recetas...">
+                <button id="btnBuscar" class="search-btn">Filtrar</button>
+            </div>
+        </div>
+
+        <div id="recetas" class="recetas-grid">
+            <div class="loading">
+                <h3>Cargando catálogo completo...</h3>
+                <p>Obteniendo todas las recetas disponibles</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="sidebar" class="sidebar">
+        <button class="close-btn" onclick="cerrarFormulario()">&times;</button>
+        <div class="sidebar-content">
+            <h2>Tu Pedido</h2>
+            
+            <div class="form-group">
+                <label for="cliente">Nombre completo:</label>
+                <input type="text" id="cliente" placeholder="Tu nombre">
+            </div>
+            
+            <div class="form-group">
+                <label for="direccion">Dirección de entrega:</label>
+                <input type="text" id="direccion" placeholder="Tu dirección">
+            </div>
+            
+            <div class="form-group">
+                <label>Productos en tu carrito:</label>
+                <div id="carrito" class="carrito">
+                    <p style="text-align: center; color: #666; padding: 1rem;">Carrito vacío</p>
+                </div>
+            </div>
+
+            <div class="total-section">
+                <h3>Total a pagar:</h3>
+                <input type="text" id="total" value="$0" readonly style="background: transparent; border: none; text-align: center; font-size: 1.3rem; font-weight: bold; color: #e74c3c;">
+            </div>
+            
+            <button id="btnPedido" class="btn-pedido">Hacer Pedido</button>
+        </div>
+    </div>
+
+    <script src="../script/tienda.js"></script>
+</body>
+</html>

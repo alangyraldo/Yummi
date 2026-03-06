@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cupones</title>
+    <link rel="stylesheet" href="../css/cupones.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <button class="back-btn">&#8249;</button>
+            <h1>Cupones</h1>
+            <button class="menu-btn">&#8942;</button>
+        </div>
+
+        <div class="search-container">
+            <div class="search-box">
+                <span></span>
+                <input type="text" id="searchInput" placeholder="Buscar cupones">
+            </div>
+        </div>
+
+        <div class="coupons-grid" id="couponsGrid">
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button class="modal-close" id="modalClose">&#8249;</button>
+                <div class="modal-logo" id="modalLogo"></div>
+                <div class="modal-title" id="modalTitle"></div>
+                <div class="modal-subtitle" id="modalSubtitle"></div>
+            </div>
+            <div class="modal-body">
+                <div class="coupon-detail">
+                    <div class="detail-value" id="modalValue"></div>
+                    <div class="detail-label" id="modalLabel"></div>
+                </div>
+                <div class="coupon-description" id="modalDescription"></div>
+                <div class="coupon-code">
+                    <div class="code-label">Coupon Code</div>
+                    <div class="code-value" id="modalCode"></div>
+                </div>
+                <div class="modal-actions">
+                    <button class="btn btn-secondary" id="btnCancelar">Cancel</button>
+                    <button class="btn btn-primary" id="btnGuardar">Save & Use</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="success-message" id="successMessage">
+        Cupón guardado y listo para usar
+    </div>
+
+    <script src="../script/cupones.js"></script>
+</body>
+</html>
